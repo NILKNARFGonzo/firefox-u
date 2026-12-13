@@ -1,0 +1,11 @@
+{
+  "repository": "https://github.com/mozilla-firefox/firefox.git",
+  "ref": "refs/heads/main",
+  "commit": "4a6d5e67e2d8dc7efb009e2213ef8391d84ff784",
+  "checked_at": "2026-12-13",
+  "license": "MPL-2.0",
+  "source_imported": false,
+  "source_ref_fetched": true,
+  "fetch_mode": "depth=1,filter=blob:none",
+  "github_fork": false
+}

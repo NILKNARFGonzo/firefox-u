@@ -1,0 +1,10 @@
+/build/
+/build-host/
+/cmake-build-*/
+*.elf
+*.rpx
+*.wuhb
+*.map
+*.lst
+*.o
+*.d
